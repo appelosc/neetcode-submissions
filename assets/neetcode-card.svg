@@ -2,7 +2,7 @@
 <style>.t{fill:#e6edf3}.m{fill:#8b949e}</style>
 <rect x="0.5" y="0.5" width="759" height="329" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="38" class="t" font-size="19" font-weight="600">NeetCode Progress · @appelosc</text>
-<text x="736" y="38" class="m" font-size="11" text-anchor="end">updated 2026-12-11</text>
+<text x="736" y="38" class="m" font-size="11" text-anchor="end">updated 2026-12-12</text>
 <circle cx="92" cy="136" r="54" fill="none" stroke="#21262d" stroke-width="8"/>
 <path d="M93.62,82.02 A54,54 0 0 1 144.98,146.43" fill="none" stroke="#00b8a3" stroke-width="8" stroke-linecap="round"/>
 <path d="M144.26,149.59 A54,54 0 1 1 90.38,82.02" fill="none" stroke="#ffc01e" stroke-width="8" stroke-linecap="round"/>
@@ -166,20 +166,21 @@
 <rect x="638" y="110" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-09: 0</title></rect>
 <rect x="638" y="124" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-10: 0</title></rect>
 <rect x="638" y="138" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-11: 0</title></rect>
+<rect x="638" y="152" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-12: 0</title></rect>
 <text x="372" y="200" class="m" font-size="12">Recently solved</text>
 <circle cx="376" cy="216" r="3.5" fill="#ffc01e"/>
 <text x="386" y="220" class="t" font-size="13">Car Fleet</text>
 <text x="736" y="220" class="m" font-size="11" text-anchor="end">Dec 01</text>
 <circle cx="376" cy="237" r="3.5" fill="#ffc01e"/>
-<text x="386" y="241" class="t" font-size="13">Evaluate Reverse Polish Notation</text>
+<text x="386" y="241" class="t" font-size="13">Minimum Stack</text>
 <text x="736" y="241" class="m" font-size="11" text-anchor="end">Nov 30</text>
 <circle cx="376" cy="258" r="3.5" fill="#ffc01e"/>
-<text x="386" y="262" class="t" font-size="13">Minimum Stack</text>
+<text x="386" y="262" class="t" font-size="13">Evaluate Reverse Polish Notation</text>
 <text x="736" y="262" class="m" font-size="11" text-anchor="end">Nov 30</text>
 <circle cx="376" cy="279" r="3.5" fill="#ffc01e"/>
 <text x="386" y="283" class="t" font-size="13">Daily Temperatures</text>
 <text x="736" y="283" class="m" font-size="11" text-anchor="end">Nov 29</text>
 <circle cx="376" cy="300" r="3.5" fill="#ffc01e"/>
-<text x="386" y="304" class="t" font-size="13">Valid Sudoku</text>
+<text x="386" y="304" class="t" font-size="13">String Encode And Decode</text>
 <text x="736" y="304" class="m" font-size="11" text-anchor="end">Nov 28</text>
 </svg>
